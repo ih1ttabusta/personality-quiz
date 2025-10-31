@@ -1,0 +1,69 @@
+/* STYLE SECTIONING TAGS */
+body {
+  font-family: 'Kingthings';
+  color: #ebebeb;
+  margin: 20px;
+
+  background-image: url('assets/background.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* STYLE TEXT */
+@font-face {
+  font-family: 'Kingthings';
+  src: url('fonts/Kingthings Trypewriter 2.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Roman';
+  src: url('fonts/RomanAntique-Italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Blackletter';
+  src: url('fonts/F25_BlackletterTypewriter.ttf') format('truetype');
+}
+
+h1 {
+  font-family: 'Blackletter';
+  font-size: 35px
+  color: #ebebeb;
+}
+
+h2 {
+  font-family: 'Roman';
+  font-size: 14px
+  color: #ebebeb;
+  margin-top: 20px; 
+}
+
+/* STYLE FLEX CONTAINER */
+.question {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px; 
+}
+  
+/* STYLE FLEX ITEM */
+.answer-choice {
+  margin: 20px;
+  display: inline-block;
+  text-align: center;
+  vertical-align: top;
+}
+
+/* STYLE IMAGES */
+.answer-choice img {
+  height: 200px;
+}
+
+/* STYLE BUTTON */
+button { 
+  background-color: #001e57;
+  border: none;
+  font-family: 'Kingthings';
+  color: #ebebeb;
+  cursor: pointer;
+}
